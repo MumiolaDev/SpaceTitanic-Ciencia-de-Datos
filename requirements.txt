@@ -1,0 +1,9 @@
+pandas>=2.3,<3
+numpy>=2.4,<3
+scikit-learn>=1.8,<2
+seaborn>=0.13,<1
+matplotlib>=3.10,<4
+jupyter
+
+# Sólo necesario para scripts/submit_kaggle.py (envío automatizado a Kaggle)
+kaggle

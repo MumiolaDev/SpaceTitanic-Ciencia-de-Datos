@@ -1,0 +1,19 @@
+# Bytecode / cache de Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración local de Claude Code (no forma parte del repositorio público)
+.claude/
+CLAUDE.md
